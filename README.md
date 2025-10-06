@@ -1,0 +1,2 @@
+# Taller-2-FidelizaBot-Grupo-4-Ver-nica-Guerrero---Juli-n-Caballero-
+FidelizaBot es un sistema de puntos y recompensas para pequeños negocios. Permite registrar clientes, acumular puntos por compras y canjearlos por beneficios. Aplica principios de programación orientada a objetos, especialmente la herencia, para manejar distintos tipos de clientes y sus beneficios. Realizado por: Verónica Guerrero, Julián Caballero
